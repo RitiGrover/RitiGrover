@@ -1,16 +1,14 @@
 <h1 align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&duration=3000&pause=1000&color=EC4899&left=true&vCenter=true&width=600&lines=Hi%2C+I'm+Riti+Grover" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&duration=3000&pause=1000&color=EC4899&left=true&vCenter=true&width=600&lines=Hi%2C+I'm+Riti+Grover+%F0%9F%A6%8A" />
 </h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=19&duration=3000&pause=1000&color=555555&left=true&vCenter=true&width=650&lines=Computer+Science+Student;AI%2FML+%26+Cybersecurity+Enthusiast;Full+Stack+Developer;Always+building+something+new" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=19&duration=3000&pause=1000&color=555555&left=true&vCenter=true&width=650&lines=Computer+Science+Student;AI%2FML+Enthusiast;Full+Stack+Developer;Always+building+something+new" />
 
 <br>
 
-I like building things, breaking things, and figuring out how they work.
+I like building things, figuring out how they work, and turning random ideas into actual projects.
 
-I'm a Computer Science student at Manipal Institute of Technology, Bengaluru. I'm interested in AI/ML, cybersecurity and software development. Most of my projects start with a problem I find interesting and end with me trying to build a solution for it.
-
-Currently exploring AI, web security and intelligent applications.
+I'm currently studying Computer Science at Manipal Institute of Technology, Bengaluru. I enjoy working on AI/ML, software development and exploring new technologies.
 
 ---
 
@@ -55,22 +53,15 @@ Currently exploring AI, web security and intelligent applications.
 <img src="https://img.shields.io/badge/Docker-EC4899?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-EC4899?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-EC4899?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-EC4899?style=for-the-badge&logo=linux&logoColor=white"/>
 </p>
 
 ---
 
 ## Things I've Built
 
-### TrustLens
-
-A browser extension that gives websites a Trust Score based on security signals, domain reputation, phishing indicators and AI-powered analysis.
-
-Currently building.
-
 ### Smurfing Hunters
 
-A cryptocurrency transaction monitoring system using Graph Neural Networks to identify suspicious wallet activity.
+A cryptocurrency transaction monitoring system that uses Graph Neural Networks to identify suspicious wallet activity.
 
 **Python · PyTorch · Streamlit · NetworkX**
 
@@ -110,4 +101,4 @@ An AI-powered timetable generator using Constraint Satisfaction Problems, backtr
 
 ---
 
-Thanks for stopping by.
+Thanks for stopping by ♡
