@@ -10,11 +10,17 @@ I like building things, figuring out how they work, and turning random ideas int
 
 I'm currently studying Computer Science at Manipal Institute of Technology, Bengaluru. I enjoy working on AI/ML, software development, and exploring new technologies.
 
+### A little about what I work on
+
+- Building AI/ML projects involving **Graph Neural Networks, NLP and intelligent systems**
+- Working on **Smurfing Hunters**, a GNN-based system for identifying suspicious cryptocurrency transactions
+- Built **Timetable AI**, an AI-powered timetable generator using constraint satisfaction and optimization techniques
+- Currently working on a **research project in UAV-assisted Mobile Edge Computing and NOMA**, exploring energy-efficient resource allocation using deep reinforcement learning
+- Interested in turning research ideas into practical, usable applications
+
 ---
 
 ## Tech Stack
-
-### Languages
 
 <p>
 <img src="https://img.shields.io/badge/Python-EC4899?style=for-the-badge&logo=python&logoColor=white"/>
@@ -25,51 +31,24 @@ I'm currently studying Computer Science at Manipal Institute of Technology, Beng
 <img src="https://img.shields.io/badge/SQL-EC4899?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-### Frontend
-
 <p>
 <img src="https://img.shields.io/badge/React-EC4899?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-EC4899?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-EC4899?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-EC4899?style=for-the-badge&logo=vite&logoColor=white"/>
-</p>
-
-### Backend
-
-<p>
 <img src="https://img.shields.io/badge/Node.js-EC4899?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-EC4899?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-EC4899?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-EC4899?style=for-the-badge&logo=flask&logoColor=white"/>
-</p>
-
-### AI / ML
-
-<p>
+<img src="https://img.shields.io/badge/Streamlit-EC4899?style=for-the-badge&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EC4899?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--Learn-EC4899?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-EC4899?style=for-the-badge&logo=xgboost&logoColor=white"/>
+</p>
+
+<p>
 <img src="https://img.shields.io/badge/Pandas-EC4899?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-EC4899?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-EC4899?style=for-the-badge&logo=opencv&logoColor=white"/>
-</p>
-
-### Databases
-
-<p>
 <img src="https://img.shields.io/badge/PostgreSQL-EC4899?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-EC4899?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-EC4899?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-### Tools
-
-<p>
 <img src="https://img.shields.io/badge/Git-EC4899?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-EC4899?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-EC4899?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-EC4899?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-EC4899?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-EC4899?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
