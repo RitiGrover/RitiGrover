@@ -57,22 +57,6 @@ I'm currently studying Computer Science at Manipal Institute of Technology, Beng
 
 ---
 
-## GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=RitiGrover&show_icons=true&hide_border=true&bg_color=ffffff&title_color=EC4899&icon_color=EC4899&text_color=555555&count_private=true&include_all_commits=true" height="170"/>
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RitiGrover&layout=compact&hide_border=true&bg_color=ffffff&title_color=EC4899&text_color=555555&langs_count=8" height="170"/>
-</p>
-
----
-
-## GitHub Activity
-
-[![Riti's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=RitiGrover&bg_color=ffffff&color=555555&line=EC4899&point=EC4899&area=true&hide_border=true)](https://github.com/RitiGrover)
-
----
-
 ## Find Me
 
 <p>
