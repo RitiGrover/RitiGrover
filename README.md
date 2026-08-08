@@ -1,5 +1,5 @@
 <h1 align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&duration=3000&pause=1000&color=EC4899&left=true&vCenter=true&width=600&lines=Hi%2C+I'm+Riti+Grover+%F0%9F%A6%8A" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&duration=3000&pause=1000&color=EC4899&left=true&vCenter=true&width=600&lines=Hi%2C+I'm+Riti+Grover" />
 </h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=19&duration=3000&pause=1000&color=555555&left=true&vCenter=true&width=650&lines=Computer+Science+Student;AI%2FML+Enthusiast;Full+Stack+Developer;Always+building+something+new" />
@@ -57,33 +57,19 @@ I'm currently studying Computer Science at Manipal Institute of Technology, Beng
 
 ---
 
-## Things I've Built
-
-### Smurfing Hunters
-
-A cryptocurrency transaction monitoring system that uses Graph Neural Networks to identify suspicious wallet activity.
-
-**Python · PyTorch · Streamlit · NetworkX**
-
-[View Project](https://github.com/RitiGrover/Smurfing-Hunters)
-
-### Timetable AI
-
-An AI-powered timetable generator using Constraint Satisfaction Problems, backtracking, MRV and forward checking.
-
-**React · FastAPI · Python**
-
-[View Project](https://github.com/RitiGrover/Timetable-AI)
-
----
-
 ## GitHub Stats
 
 <p>
-<img src="https://github-readme-stats.vercel.app/api?username=RitiGrover&show_icons=true&hide_border=true&title_color=EC4899&icon_color=EC4899&text_color=555555&bg_color=ffffff" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RitiGrover&layout=compact&hide_border=true&title_color=EC4899&text_color=555555&bg_color=ffffff" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=RitiGrover&show_icons=true&hide_border=true&bg_color=ffffff&title_color=EC4899&icon_color=EC4899&text_color=555555&count_private=true&include_all_commits=true" height="170"/>
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RitiGrover&layout=compact&hide_border=true&bg_color=ffffff&title_color=EC4899&text_color=555555&langs_count=8" height="170"/>
 </p>
+
+---
+
+## GitHub Activity
+
+[![Riti's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=RitiGrover&bg_color=ffffff&color=555555&line=EC4899&point=EC4899&area=true&hide_border=true)](https://github.com/RitiGrover)
 
 ---
 
@@ -94,11 +80,11 @@ An AI-powered timetable generator using Constraint Satisfaction Problems, backtr
 <img src="https://img.shields.io/badge/Portfolio-EC4899?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/ritigrover/">
 <img src="https://img.shields.io/badge/LinkedIn-EC4899?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 </p>
 
 ---
 
-Thanks for stopping by ♡
+Thanks for stopping by.
