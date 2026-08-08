@@ -57,6 +57,14 @@ I'm currently studying Computer Science at Manipal Institute of Technology, Beng
 
 ---
 
+## GitHub Contributions
+
+<p align="left">
+  <img src="https://gitblend.com/api/contributions?username=RitiGrover" alt="GitHub Contributions"/>
+</p>
+
+---
+
 ## Find Me
 
 <p>
